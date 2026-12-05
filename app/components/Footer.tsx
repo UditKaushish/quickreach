@@ -15,7 +15,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li>
                 <Link
-                  href="/services/web-development"
+                  href="/#services"
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-300"
                 >
                   Web Development
@@ -23,7 +23,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link
-                  href="/services/brand-marketing"
+                  href="/#services"
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-300"
                 >
                   Brand Marketing
@@ -31,7 +31,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link
-                  href="/services/ai-chatbots"
+                  href="/#services"
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-300"
                 >
                   AI Chatbots
@@ -43,20 +43,20 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/about" className="text-sm text-gray-400 hover:text-white transition-colors duration-300">
+                <Link href="/#about" className="text-sm text-gray-400 hover:text-white transition-colors duration-300">
                   About Us
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/portfolio"
+                  href="/#portfolio"
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-300"
                 >
                   Portfolio
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-sm text-gray-400 hover:text-white transition-colors duration-300">
+                <Link href="/#contact" className="text-sm text-gray-400 hover:text-white transition-colors duration-300">
                   Contact
                 </Link>
               </li>

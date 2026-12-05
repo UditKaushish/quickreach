@@ -54,7 +54,7 @@ const Header = () => {
       <nav className="container w-full px-4 sm:px-6 lg:px-8 py-4">
         <div className="flex justify-between items-center">
           <ScrollLink
-            to="home"
+            to="hero"
             smooth={true}
             duration={500}
             className="text-xl sm:text-2xl font-bold text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 transition-colors duration-300 cursor-pointer"
@@ -91,7 +91,7 @@ const Header = () => {
       {mobileMenuOpen && (
         <div className="md:hidden bg-white dark:bg-gray-900 py-4 w-full">
           <div className="container mx-auto px-4 flex flex-col space-y-4">
-            <NavLink to="home" onClick={toggleMobileMenu}>
+            <NavLink to="hero" onClick={toggleMobileMenu}>
               Home
             </NavLink>
             <NavLink to="services" onClick={toggleMobileMenu}>

@@ -16,6 +16,8 @@ Marketing website for QuickReach, a digital agency offering website development,
 
 ## Run locally
 
+Requires Node.js 18.17 or newer.
+
 Frontend:
 
 ```bash
@@ -25,7 +27,14 @@ npm run dev
 
 The site runs at http://localhost:3000.
 
-Backend (needed for the contact form):
+Production build:
+
+```bash
+npm run build
+npm start
+```
+
+Backend (needed for the contact form), in a second terminal:
 
 ```bash
 cd backend
@@ -34,4 +43,8 @@ cp .env.example .env   # then fill in EMAIL_USER and EMAIL_PASS
 node server.js
 ```
 
-The server runs at http://localhost:5000. `EMAIL_PASS` must be a Gmail app password, not your account password.
+The server runs at http://localhost:5001 (set `PORT` to change it; 5000 is avoided because macOS reserves it for the AirPlay Receiver). `EMAIL_PASS` must be a Gmail app password, not your account password.
+
+`POST /send-email` expects JSON `{ "name", "email", "message" }`. It responds with 400 when a field is missing or invalid, 503 when `EMAIL_USER` / `EMAIL_PASS` are not set, and 500 when Gmail rejects the send.
+
+The contact form posts to `http://localhost:5001` by default. To point it at a backend running elsewhere, copy `.env.example` (in the project root) to `.env.local` and set `NEXT_PUBLIC_CONTACT_API_URL`, then restart (the value is read at build time for production builds).
